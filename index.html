@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>A Escada do Frio: guia de ar-condicionado em PDF | R$ 12,90</title>
+  <meta name="description" content="Guia em PDF de 106 páginas sobre instalação de ar-condicionado como negócio, em 3 degraus: instalar bem feito, fazer o cliente voltar e montar equipe.">
+  <link rel="preload" as="font" type="font/woff2" href="fontes/poppins-800.woff2" crossorigin>
+  <link rel="preload" as="image" href="img/capa-guia-480.webp" type="image/webp">
+  <script>document.documentElement.className = "js";</script>
+  <!--
+    v4 (31/12/2026). Copy aprovada "Escada do Frio, revisão 3" aplicada no visual e na estrutura da v3.
+    Produto: só o e-book, R$ 12,90, sem VSL. A v3 (mini curso + dois planos) está em _versoes.
+    Campos amarelos = o Adriel preenche. Link de pagamento: constante CHECKOUT, no fim deste arquivo.
+  -->
+  <style>
+    @font-face { font-family: "Poppins"; font-weight: 600; font-display: swap; src: url("fontes/poppins-600.woff2") format("woff2"); }
+    @font-face { font-family: "Poppins"; font-weight: 800; font-display: swap; src: url("fontes/poppins-800.woff2") format("woff2"); }
+    :root {
+      --marinho: #0E2444; --marinho-2: #081730; --azul: #1E73BE; --quente: #F28C28; --quente-claro: #FFB454; --cta: #17803D; --cta-2: #0E5A2A;
+      --tinta: #14213A; --suave: #47566D; --linha: #DCE3EC; --claro: #F3F6FA; --creme: #FFF5E8; --branco: #fff; --verde: #1F8A4C;
+      --f: "Segoe UI", Roboto, "Helvetica Neue", Arial, system-ui, sans-serif;
+      --ft: "Poppins", "Segoe UI", Roboto, Arial, system-ui, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 76px; overflow-x: clip; }
+    body { margin: 0; font-family: var(--f); font-size: 17px; line-height: 1.55; color: var(--tinta); background: var(--branco); overflow-x: hidden; }
+    img { display: block; max-width: 100%; height: auto; }
+    h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0; }
+    ul, ol { list-style: none; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    h1, h2, h3 { font-family: var(--ft); line-height: 1.12; letter-spacing: -.02em; font-weight: 800; color: var(--marinho); text-wrap: balance; }
+    h2 { font-size: clamp(1.6rem, 5.6vw, 2.5rem); }
+    h3 { font-size: 1.18rem; letter-spacing: -.01em; }
+    a { color: inherit; }
+    .ic { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+    .larg { width: min(100% - 32px, 1080px); margin-inline: auto; }
+    .estreito { width: min(100% - 32px, 700px); margin-inline: auto; }
+    section { padding: 56px 0; }
+    @media (min-width: 900px) { section { padding: 84px 0; } }
+    .fundo-claro { background: var(--claro); }
+    .fundo-escuro { background: linear-gradient(160deg, var(--marinho) 0%, var(--marinho-2) 70%); color: #fff; }
+    .fundo-escuro h2, .fundo-escuro h3 { color: #fff; }
+
+    /* ── Cabeça de seção: etiqueta em pílula + título, no centro ── */
+    .cab { text-align: center; }
+    .cab h2 { margin-top: 14px; }
+    .cab h2 em, .hero h1 em { font-style: normal; color: var(--quente); }
+    .fundo-escuro .cab h2 em, .hero h1 em { color: var(--quente-claro); }
+    .sub { margin: 14px auto 0; font-size: 1.06rem; color: var(--suave); max-width: 620px; }
+    .fundo-escuro .sub { color: #c9d6ea; }
+    .selo { display: inline-block; padding: 7px 16px; border-radius: 999px; background: #E2E8F3; color: var(--marinho); font-family: var(--ft); font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+    .fundo-escuro .selo, .hero .selo { background: rgba(255, 255, 255, .1); color: var(--quente-claro); box-shadow: 0 0 0 1px rgba(255, 255, 255, .18) inset; }
+    .campo { background: #FFE14D; color: #111; padding: 0 .3em; border-radius: 4px; font-weight: 800; box-shadow: 0 0 0 2px #111 inset; }
+    .aviso { margin-top: 14px; font-size: .8rem; line-height: 1.45; color: var(--suave); }
+    .aviso--caixa { padding: 12px 14px; border-left: 4px solid var(--quente); background: var(--creme); border-radius: 0 8px 8px 0; color: #3b4658; text-align: left; }
+    .caixa { margin-top: 24px; padding: 18px 18px 20px; border: 2px solid var(--marinho); border-radius: 14px; background: var(--creme); text-align: left; }
+    .caixa b:first-child { color: var(--marinho); }
+    .rascunho { margin-top: 22px; padding: 14px 16px; border: 3px dashed #111; border-radius: 12px; background: #FFE14D; color: #111; font-weight: 700; line-height: 1.4; text-align: left; }
+    .foto { border-radius: 18px; background: var(--linha); width: 100%; }
+    .duas { display: grid; gap: 28px; }
+    @media (min-width: 900px) { .duas { grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; } }
+
+    /* ── Botão: pula, anel que pulsa, brilho que passa, afunda no toque ── */
+    .botao { position: relative; isolation: isolate; display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 62px; padding: 14px 22px; border: 0; border-radius: 999px; background: var(--cta); color: #fff; font-family: var(--ft); font-size: 1.02rem; font-weight: 800; line-height: 1.2; letter-spacing: .02em; text-align: center; text-decoration: none; text-transform: uppercase; box-shadow: 0 6px 0 var(--cta-2), 0 14px 26px rgba(23, 128, 61, .36); transition: transform .12s ease, box-shadow .12s ease; -webkit-tap-highlight-color: transparent; animation: pula 1.5s ease-in-out infinite; }
+    @keyframes pula { 0%, 100% { scale: 1; } 12% { scale: .97; } 38% { scale: 1.055; } 58% { scale: .99; } 74% { scale: 1.02; } }
+    .botao::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--cta); opacity: 0; pointer-events: none; animation: anel 1.9s ease-out infinite; }
+    @keyframes anel { 0% { transform: scale(1); opacity: .55; } 70%, 100% { transform: scale(1.08, 1.5); opacity: 0; } }
+    .brilho { position: absolute; inset: 0; border-radius: inherit; overflow: hidden; pointer-events: none; }
+    .brilho::after { content: ""; position: absolute; top: 0; left: 0; width: 35%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .45), transparent); transform: translateX(-140%) skewX(-20deg); animation: brilho 3.4s ease-in-out infinite; }
+    @keyframes brilho { 0% { transform: translateX(-140%) skewX(-20deg); } 60%, 100% { transform: translateX(340%) skewX(-20deg); } }
+    .botao .ic { stroke-width: 3; transition: transform .2s ease; }
+    .botao:hover { transform: translateY(2px); box-shadow: 0 4px 0 var(--cta-2), 0 10px 20px rgba(23, 128, 61, .32); }
+    .botao:hover .ic { transform: translateX(5px); }
+    .botao:active { transform: translateY(6px); box-shadow: 0 0 0 var(--cta-2); }
+    .botao--linha { background: #fff; color: var(--marinho); box-shadow: 0 0 0 2px var(--marinho) inset; animation: none; min-height: 54px; font-size: .92rem; }
+    .botao--linha::before { display: none; }
+    .botao--linha:hover { background: var(--marinho); color: #fff; box-shadow: 0 0 0 2px var(--marinho) inset; transform: none; }
+    .botao:focus-visible, summary:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--quente-claro); outline-offset: 3px; }
+    .cta { margin: 30px auto 0; max-width: 460px; }
+    .micro { margin-top: 16px; font-size: .86rem; font-weight: 600; color: var(--suave); text-align: center; }
+    .fundo-escuro .micro, .hero .micro { color: #c9d6ea; }
+
+    /* ── Entrada ao rolar (só com JS; sem JS tudo aparece) ── */
+    .js .rv { opacity: 0; transform: translateY(22px); transition: opacity .55s ease, transform .55s cubic-bezier(.2, .7, .2, 1); transition-delay: var(--d, 0s); }
+    .js .rv.visto { opacity: 1; transform: none; }
+
+    /* ── Faixa que corre + topo fixo ── */
+    .corre { overflow: hidden; background: var(--quente); color: var(--marinho-2); }
+    .corre__trilho { display: flex; width: max-content; animation: correr 38s linear infinite; }
+    .corre ul { display: flex; flex: none; }
+    .corre li { padding: 7px 0; font-family: var(--ft); font-size: .72rem; font-weight: 800; letter-spacing: .08em; white-space: nowrap; }
+    .corre li::after { content: "•"; margin: 0 14px; }
+    @keyframes correr { to { transform: translateX(-50%); } }
+    .topo { position: sticky; top: 0; z-index: 20; background: rgba(8, 23, 48, .96); color: #fff; box-shadow: 0 6px 20px rgba(0, 0, 0, .25); }
+    .topo__dentro { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; }
+    .marca { display: flex; align-items: center; gap: 10px; font-family: var(--ft); font-weight: 800; font-size: .95rem; line-height: 1.15; text-decoration: none; }
+    .marca .ic { width: 36px; height: 36px; padding: 7px; border-radius: 50%; background: var(--quente); color: var(--marinho-2); }
+    .topo__botao { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border-radius: 999px; background: var(--cta); color: #fff; font-family: var(--ft); font-size: .8rem; font-weight: 800; text-decoration: none; text-transform: uppercase; letter-spacing: .02em; animation: pula 1.8s ease-in-out infinite; }
+
+    /* ── Hero ── */
+    .hero { padding: 34px 0 48px; color: #fff; text-align: center; background: radial-gradient(900px 420px at 50% 38%, rgba(30, 115, 190, .45) 0, transparent 70%), linear-gradient(170deg, var(--marinho) 0%, var(--marinho-2) 80%); }
+    .hero h1 { margin-top: 16px; color: #fff; font-size: clamp(1.7rem, 8.6vw, 3.2rem); line-height: 1.06; letter-spacing: -.03em; }
+    .hero__sub { margin: 16px auto 0; max-width: 560px; font-size: 1.02rem; color: #dbe5f3; }
+    .hero__sub b { color: #fff; }
+    .palco { position: relative; width: min(100%, 380px); aspect-ratio: 1 / .92; margin: 30px auto 0; }
+    .palco > * { position: absolute; }
+    .palco__guia { left: 26%; top: 2%; width: 48%; padding: 7px; border-radius: 14px; background: #111827; box-shadow: 0 22px 44px rgba(0, 0, 0, .5); z-index: 2; animation: flutua 5s ease-in-out infinite; }
+    .palco__guia img { border-radius: 8px; width: 100%; }
+    .palco__forn { right: 1%; top: 30%; width: 31%; rotate: 7deg; border-radius: 6px; box-shadow: 0 16px 30px rgba(0, 0, 0, .45); animation: flutua 6s ease-in-out -2s infinite; }
+    .palco__fone { left: 0; top: 24%; width: 36%; z-index: 3; rotate: -6deg; animation: flutua 5.5s ease-in-out -1s infinite; }
+    .palco__selo { right: 4%; top: 0; z-index: 4; display: grid; place-items: center; align-content: center; width: 84px; height: 84px; border-radius: 50%; background: var(--quente); color: var(--marinho-2); font-family: var(--ft); font-size: .62rem; font-weight: 800; line-height: 1.15; text-transform: uppercase; letter-spacing: .04em; box-shadow: 0 10px 22px rgba(0, 0, 0, .4); rotate: 10deg; }
+    .palco__selo b { font-size: 1.05rem; }
+    @keyframes flutua { 50% { transform: translateY(-7px); } }
+    .pilulas { display: grid; gap: 10px; max-width: 460px; margin: 26px auto 0; text-align: left; }
+    .pilulas li { display: grid; grid-template-columns: 22px 1fr; gap: 12px; align-items: center; padding: 13px 16px; border-radius: 14px; background: rgba(255, 255, 255, .06); box-shadow: 0 0 0 1px rgba(255, 255, 255, .13) inset; font-size: .95rem; line-height: 1.3; }
+    .pilulas .ic { width: 22px; height: 22px; color: var(--quente-claro); stroke-width: 3; }
+    @media (min-width: 900px) {
+      .hero { padding: 64px 0 76px; text-align: left; }
+      .hero__grade { display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(0, .78fr); gap: 40px; align-items: center; }
+      .hero h1 { font-size: clamp(2.7rem, 4.7vw, 4.1rem); line-height: 1.04; }
+      .hero__sub { max-width: 620px; font-size: 1.12rem; }
+      .hero__sub, .pilulas, .hero .cta { margin-inline: 0; }
+      .hero .micro { text-align: left; max-width: 460px; }
+      .hero__grade > :nth-child(2) { grid-column: 2; grid-row: 1 / span 2; align-self: start; margin-top: 56px; }
+      .hero .larg, .topo .larg, .topo.larg { width: min(100% - 48px, 1220px); }
+      .palco { width: 100%; max-width: 470px; margin-top: 0; }
+      .pilulas { grid-template-columns: 1fr 1fr; max-width: none; }
+    }
+
+    /* ── Celular desenhado (aulas) ── */
+    .fone { padding: 7px; border-radius: 26px; background: #0b1220; box-shadow: 0 16px 34px rgba(8, 23, 48, .4), 0 0 0 1px rgba(255, 255, 255, .12) inset; }
+    .fone__tela { border-radius: 20px; overflow: hidden; background: var(--marinho-2); color: #fff; text-align: left; }
+    .fone__topo { display: block; padding: 9px 10px 7px; font-family: var(--ft); font-size: .54rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--quente-claro); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .fone__video { position: relative; display: flex; flex-direction: column; justify-content: flex-end; aspect-ratio: 16 / 11; padding: 10px; background: #1b2f52 center / cover; }
+    .fone__video::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8, 23, 48, .15), rgba(8, 23, 48, .9)); }
+    .fone__video::after { content: ""; position: absolute; left: 50%; top: 38%; width: 38px; height: 38px; translate: -50% -50%; border-radius: 50%; background: rgba(255, 255, 255, .95) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23081730'/%3E%3C/svg%3E") center / 22px no-repeat; box-shadow: 0 6px 16px rgba(0, 0, 0, .45); }
+    .fone__video span, .fone__video b { position: relative; font-family: var(--ft); line-height: 1.12; }
+    .fone__video span { font-size: .58rem; font-weight: 800; letter-spacing: .1em; color: var(--quente-claro); }
+    .fone__video b { margin-top: 2px; font-size: .82rem; font-weight: 800; }
+    .fone__barra { height: 3px; background: rgba(255, 255, 255, .18); }
+    .fone__barra i { display: block; height: 100%; width: var(--p, 35%); background: var(--quente); }
+    .fone__lista li { display: grid; grid-template-columns: 16px 1fr; gap: 7px; align-items: center; padding: 7px 10px; border-top: 1px solid rgba(255, 255, 255, .08); font-size: .6rem; line-height: 1.25; color: #c9d6ea; }
+    .fone__lista li > span { display: grid; place-items: center; width: 16px; height: 16px; border-radius: 4px; background: rgba(255, 255, 255, .12); font-size: .55rem; font-weight: 800; }
+    .fone__lista .agora { background: var(--quente); color: var(--marinho-2); font-weight: 800; }
+    .fone__lista .agora > span { background: var(--marinho-2); color: #fff; }
+    .palco__fone .fone__lista li:nth-child(n+3) { display: none; }
+    .palco__fone { padding: 5px; border-radius: 18px; }
+    .palco__fone .fone__tela { border-radius: 14px; }
+    .palco__fone .fone__topo { font-size: .42rem; padding: 6px 7px 5px; }
+    .palco__fone .fone__video { padding: 7px; }
+    .palco__fone .fone__video::after { width: 26px; height: 26px; background-size: 16px; }
+    .palco__fone .fone__video span { font-size: .44rem; }
+    .palco__fone .fone__video b { font-size: .56rem; }
+    .palco__fone .fone__lista li { font-size: .44rem; padding: 5px 7px; grid-template-columns: 12px 1fr; gap: 5px; }
+    .palco__fone .fone__lista li > span { width: 12px; height: 12px; font-size: .4rem; }
+
+    /* ── Cards com ícone redondo (para quem é, o que vai aprender) ── */
+    .fichas { display: grid; gap: 12px; margin-top: 30px; }
+    .fichas li { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: center; padding: 16px 18px; border-radius: 18px; background: #fff; border: 1px solid var(--linha); box-shadow: 0 6px 18px rgba(8, 23, 48, .06); font-weight: 600; line-height: 1.35; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+    .fichas li:hover { transform: translateY(-4px); box-shadow: 0 16px 30px rgba(8, 23, 48, .14); border-color: var(--quente); }
+    .fichas .ic { width: 44px; height: 44px; padding: 10px; border-radius: 50%; background: var(--quente); color: var(--marinho-2); }
+    .fichas--azul .ic { background: var(--marinho); color: var(--quente-claro); }
+    .fichas small { display: block; margin-top: 3px; font-size: .84rem; font-weight: 400; color: var(--suave); }
+    @media (min-width: 700px) { .fichas { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 1000px) { .fichas { grid-template-columns: repeat(3, 1fr); } }
+
+    /* ── Esteiras que andam sozinhas (páginas do guia e aulas) ── */
+    .esteira { margin-top: 30px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .esteira::-webkit-scrollbar { display: none; }
+    .esteira > ul { display: flex; width: max-content; padding: 6px 0 26px; }
+    .esteira > ul > li { flex: none; margin-right: 18px; }
+    .js .esteira.anda { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+    .js .esteira.anda > ul { animation: correr var(--t, 44s) linear infinite; }
+    .js .esteira.anda:hover > ul, .js .esteira.anda.parada > ul { animation-play-state: paused; }
+    .folha { width: min(62vw, 230px); }
+    .folha img { border-radius: 10px; border: 1px solid var(--linha); box-shadow: 0 14px 28px rgba(8, 23, 48, .18); background: #fff; }
+    .folha figcaption { margin-top: 10px; font-size: .86rem; font-weight: 700; line-height: 1.3; text-align: center; }
+    .esteira .fone { width: 208px; }
+
+    /* ── O que você recebe ── */
+    .recebe { display: grid; gap: 18px; margin-top: 30px; }
+    .cartao { padding: 24px 20px; border-radius: 22px; background: #fff; border: 1px solid var(--linha); box-shadow: 0 10px 26px rgba(8, 23, 48, .08); }
+    .cartao--escuro { background: linear-gradient(160deg, var(--marinho) 0%, var(--marinho-2) 80%); color: #fff; border: 0; }
+    .cartao--escuro h3 { color: #fff; }
+    .cartao h3 { display: flex; align-items: center; gap: 10px; font-size: 1.3rem; }
+    .cartao h3 .ic { color: var(--quente); width: 28px; height: 28px; }
+    .cartao > p { margin-top: 12px; color: var(--suave); }
+    .cartao--escuro > p { color: #c9d6ea; }
+    .lista { display: grid; gap: 10px; margin-top: 16px; }
+    .lista li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; line-height: 1.4; }
+    .lista .ic { width: 22px; height: 22px; margin-top: 1px; color: var(--verde); stroke-width: 3; }
+    .cartao--escuro .lista .ic, .plano--cheio .lista .ic { color: var(--quente-claro); }
+    .capinhas { display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px; margin-top: 18px; }
+    .capinhas li { position: relative; display: flex; flex-direction: column; justify-content: flex-end; aspect-ratio: 2 / 3; padding: 6px 5px; border-radius: 6px; background: linear-gradient(170deg, #173a6b, #0a1c3a); box-shadow: 0 6px 14px rgba(0, 0, 0, .4), 0 0 0 1px rgba(255, 255, 255, .16) inset; overflow: hidden; font-family: var(--ft); font-size: clamp(.4rem, 1.9vw, .62rem); font-weight: 800; line-height: 1.12; text-transform: uppercase; color: #fff; text-align: left; transition: transform .2s ease; }
+    .capinhas li::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 34%; background: var(--quente); clip-path: polygon(0 0, 100% 0, 100% 55%, 0 100%); }
+    .capinhas li::after { content: attr(data-n); position: absolute; left: 6px; top: 4px; font-size: 1.5em; color: var(--marinho-2); }
+    .capinhas li:hover { transform: translateY(-5px) rotate(-2deg); }
+    @media (min-width: 900px) { .recebe { grid-template-columns: 1fr 1fr; align-items: stretch; } .cartao { padding: 34px; } }
+
+    /* ── De onde vem ── */
+    .origem { display: grid; gap: 12px; margin-top: 28px; text-align: left; }
+    .origem li { display: grid; grid-template-columns: 40px 1fr; gap: 14px; align-items: start; padding: 14px 16px; border-radius: 14px; background: #fff; border: 1px solid var(--linha); line-height: 1.45; }
+    .origem .ic { width: 40px; height: 40px; padding: 8px; border-radius: 10px; background: var(--marinho); color: var(--quente-claro); }
+    .origem b { color: var(--marinho); }
+    @media (min-width: 800px) { .origem { grid-template-columns: 1fr 1fr; } }
+
+    /* ── Mercado ── */
+    .cards { display: grid; gap: 14px; margin-top: 28px; }
+    .card { padding: 18px; border-radius: 16px; background: #fff; border: 1px solid var(--linha); border-top: 5px solid var(--quente); transition: transform .2s ease, box-shadow .2s ease; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 16px 30px rgba(8, 23, 48, .14); }
+    .card b { display: block; font-family: var(--ft); font-size: 1.9rem; line-height: 1.05; font-weight: 800; letter-spacing: -.02em; color: var(--marinho); font-variant-numeric: tabular-nums; }
+    .card p { margin-top: 8px; line-height: 1.4; }
+    .card small { display: block; margin-top: 10px; font-size: .78rem; color: var(--suave); }
+    @media (min-width: 800px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+    .tres { display: grid; gap: 10px; margin-top: 16px; counter-reset: n; }
+    .tres li { counter-increment: n; display: grid; grid-template-columns: 40px 1fr; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 12px; background: #fff; border: 1px solid var(--linha); font-weight: 700; line-height: 1.3; }
+    .tres li::before { content: counter(n); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--marinho); color: #fff; font-family: var(--ft); font-weight: 800; }
+    @media (min-width: 800px) { .tres { grid-template-columns: repeat(3, 1fr); } }
+
+    /* ── Escada (abas) ── */
+    .abas { display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; gap: 6px; margin-top: 28px; }
+    .aba { display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: 2px; border: 0; border-top: 6px solid var(--quente); border-radius: 12px 12px 0 0; padding: 10px; background: var(--marinho); color: #fff; font-family: var(--ft); font-size: .78rem; font-weight: 600; line-height: 1.2; text-align: left; transition: background .18s, color .18s; }
+    .aba b { font-size: 1.7rem; line-height: 1; color: var(--quente); }
+    .aba:nth-child(1) { min-height: 76px; } .aba:nth-child(2) { min-height: 108px; } .aba:nth-child(3) { min-height: 140px; }
+    .aba[aria-selected="true"] { background: var(--quente); color: var(--marinho-2); border-top-color: var(--marinho); }
+    .aba[aria-selected="true"] b { color: var(--marinho-2); }
+    .painel { padding: 20px 18px 22px; border-radius: 0 0 16px 16px; background: #fff; border: 2px solid var(--marinho); text-align: left; }
+    .painel + .painel { margin-top: 14px; }
+    .js .painel:not([hidden]) { animation: surge .35s ease both; }
+    @keyframes surge { from { opacity: 0; transform: translateY(10px); } }
+    .painel h3 { font-size: 1.3rem; }
+    .painel p { margin-top: 12px; }
+    .painel b { color: var(--marinho); }
+    .painel__faixa { display: inline-block; margin-top: 8px; padding: 4px 10px; border-radius: 8px; background: var(--creme); font-size: .88rem; font-weight: 700; color: var(--marinho); }
+    @media (min-width: 900px) { .aba { font-size: 1rem; padding: 16px; } .aba b { font-size: 2.4rem; } .painel { padding: 30px 34px; } .colunas-2 { columns: 2; column-gap: 44px; } .colunas-2 p { break-inside: avoid; } }
+
+    /* ── Calculadora ── */
+    .calc { margin-top: 24px; padding: 18px; border-radius: 20px; background: var(--marinho); color: #fff; box-shadow: 0 20px 40px rgba(8, 23, 48, .25); text-align: left; }
+    .calc__pre { display: flex; flex-wrap: wrap; gap: 8px; }
+    .calc__pre button { min-height: 44px; padding: 8px 14px; border-radius: 999px; border: 2px solid #8aa0c4; background: transparent; color: #fff; font-size: .9rem; font-weight: 700; transition: background .15s, border-color .15s; }
+    .calc__pre button:hover, .calc__pre button[aria-pressed="true"] { background: var(--quente); border-color: var(--quente); color: var(--marinho-2); }
+    .calc__linha { margin-top: 18px; }
+    .calc__linha label { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-weight: 700; line-height: 1.3; }
+    .calc__linha output { font-family: var(--ft); font-size: 1.2rem; color: var(--quente-claro); white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .calc input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 40px; margin: 2px 0 0; background: transparent; touch-action: pan-y; }
+    .calc input[type=range]::-webkit-slider-runnable-track { height: 8px; border-radius: 8px; background: #33486e; }
+    .calc input[type=range]::-moz-range-track { height: 8px; border-radius: 8px; background: #33486e; }
+    .calc input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 30px; height: 30px; margin-top: -11px; border-radius: 50%; background: var(--quente); border: 4px solid #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, .4); }
+    .calc input[type=range]::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: var(--quente); border: 4px solid #fff; }
+    .calc__total { margin-top: 20px; padding: 16px; border-radius: 14px; background: #fff; color: var(--marinho); text-align: center; }
+    .calc__total span { display: block; font-size: .86rem; font-weight: 700; color: var(--suave); }
+    .calc__total b { display: block; font-family: var(--ft); font-size: 2.3rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+    .calc__total small { display: block; margin-top: 4px; font-size: .8rem; color: var(--suave); }
+    .calc .aviso { color: #c9d6ea; }
+
+    /* ── Planos ── */
+    .planos { display: grid; gap: 22px; margin-top: 32px; }
+    .plano { position: relative; padding: 28px 22px 30px; border-radius: 24px; background: #fff; border: 1px solid var(--linha); box-shadow: 0 10px 26px rgba(8, 23, 48, .08); overflow: hidden; text-align: center; }
+    .plano--cheio { background: linear-gradient(165deg, #12305c 0%, var(--marinho-2) 75%); color: #fff; border: 0; box-shadow: 0 24px 50px rgba(8, 23, 48, .35), 0 0 0 3px var(--quente); }
+    .plano--cheio h3 { color: #fff; }
+    .plano h3 { font-size: 1.6rem; }
+    .plano__sub { margin-top: 4px; font-size: .95rem; color: var(--suave); }
+    .plano--cheio .plano__sub { color: #c9d6ea; }
+    .fita { position: absolute; top: 26px; right: -46px; width: 180px; padding: 5px 0; background: var(--quente); color: var(--marinho-2); font-family: var(--ft); font-size: .62rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; rotate: 40deg; box-shadow: 0 4px 10px rgba(0, 0, 0, .3); }
+    .plano__rot { margin-top: 20px; font-family: var(--ft); font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; text-align: left; color: var(--suave); }
+    .plano--cheio .plano__rot { color: var(--quente-claro); }
+    .plano .lista { margin-top: 10px; text-align: left; font-size: .96rem; }
+    .plano .lista .nao { color: var(--suave); }
+    .plano .lista .nao .ic { color: #8b95a5; }
+    .plano__de { margin-top: 24px; font-size: .95rem; color: var(--suave); }
+    .plano--cheio .plano__de { color: #c9d6ea; }
+    .plano__de s { text-decoration-thickness: 2px; }
+    .plano__por { margin-top: 2px; font-family: var(--ft); font-size: 2rem; font-weight: 800; line-height: 1.15; color: var(--marinho); }
+    .plano--cheio .plano__por { color: var(--quente-claro); font-size: 2.3rem; }
+    .plano .lista + .plano__por { margin-top: 24px; }
+    .plano .botao { margin-top: 20px; }
+    .plano .capinhas { margin-top: 22px; }
+    @media (min-width: 900px) { .planos { grid-template-columns: 1.15fr .85fr; align-items: start; } .plano { padding: 38px 34px; } }
+
+    /* ── Como são as aulas ── */
+    .aulas-como { display: grid; gap: 12px; margin-top: 22px; }
+    .aulas-como li { display: grid; grid-template-columns: 24px 1fr; gap: 12px; line-height: 1.4; }
+    .aulas-como .ic { color: var(--verde); stroke-width: 3; }
+
+    /* ── Garantia ── */
+    .garantia { display: grid; gap: 22px; justify-items: center; text-align: center; }
+    .selo-garantia { display: grid; place-items: center; align-content: center; gap: 2px; width: 150px; height: 150px; border-radius: 50%; background: var(--marinho); color: #fff; border: 6px double var(--quente); outline: 4px solid var(--marinho); font-family: var(--ft); font-weight: 600; text-transform: uppercase; letter-spacing: .08em; font-size: .76rem; }
+    .selo-garantia .ic { width: 34px; height: 34px; color: var(--quente); }
+    .garantia__corpo { margin-top: 16px; font-size: 1.06rem; color: var(--suave); }
+    .garantia__corpo p + p { margin-top: .9em; }
+    .garantia__corpo b { color: var(--marinho); }
+
+    /* ── Sanfona ── */
+    .sanfona { margin-top: 26px; display: grid; gap: 10px; text-align: left; }
+    .sanfona details { border: 1px solid var(--linha); border-radius: 16px; background: #fff; transition: border-color .2s, box-shadow .2s; }
+    .sanfona details[open] { border-color: var(--marinho); box-shadow: 0 10px 22px rgba(8, 23, 48, .1); }
+    .sanfona summary { display: grid; grid-template-columns: 1fr 28px; gap: 12px; align-items: center; min-height: 60px; padding: 12px 18px; font-weight: 800; line-height: 1.35; color: var(--marinho); cursor: pointer; list-style: none; }
+    .sanfona summary::-webkit-details-marker { display: none; }
+    .sanfona summary::after { content: "+"; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--claro); font-size: 1.3rem; font-weight: 400; line-height: 1; color: #B83A08; transition: rotate .25s ease, background .2s; }
+    .sanfona details[open] summary::after { rotate: 45deg; background: var(--creme); }
+    .sanfona details p { padding: 0 18px 18px; line-height: 1.5; color: var(--suave); }
+    .js .sanfona details[open] p { animation: surge .3s ease both; }
+
+    /* ── Final e rodapé ── */
+    .final { text-align: center; }
+    .final__pontos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin-top: 18px; font-size: .84rem; color: #c9d6ea; }
+    .final__pontos li { display: flex; align-items: center; gap: 6px; }
+    .final__pontos .ic { width: 18px; height: 18px; color: var(--quente-claro); stroke-width: 3; }
+    .final .aviso { color: #b7c3d6; max-width: 620px; margin-inline: auto; }
+    .rodape { padding: 32px 0 44px; background: #050F20; color: #b7c3d6; font-size: .8rem; line-height: 1.5; }
+    .rodape p + p { margin-top: 12px; }
+    .rodape__linha { margin-top: 20px; padding-top: 16px; border-top: 1px solid #1c2c48; color: #dbe5f3; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .js .rv { opacity: 1; transform: none; }
+      .js .esteira.anda { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+    }
+
+    /* ── v4: peças da copy aprovada ── */
+    .campo { white-space: nowrap; }
+    .caixa, .card, .cartao, .fichas li, .origem li, .tres li, .painel, .sanfona details { color: var(--tinta); }
+    .palco__pag { left: 1%; top: 27%; width: 31%; z-index: 3; rotate: -7deg; border-radius: 6px; box-shadow: 0 16px 30px rgba(0, 0, 0, .45); animation: flutua 5.5s ease-in-out -1s infinite; }
+    .hero .cta { margin-top: 20px; }
+    @media (max-width: 899px) { .palco { width: min(100%, 300px); margin-top: 20px; } }
+    @media (max-width: 380px) { .topo__botao { padding: 8px 12px; font-size: .74rem; } .marca { font-size: .85rem; gap: 8px; } }
+    .hero__aviso { font-weight: 400; font-size: .78rem; line-height: 1.45; max-width: 460px; margin-inline: auto; }
+    .prosa .cab { text-align: left; }
+    .prosa > p { margin-top: 1.05em; font-size: 1.08rem; line-height: 1.68; }
+    .prosa > p b { color: var(--marinho); }
+    .prosa > p.aviso { font-size: .8rem; line-height: 1.45; }
+    .prosa--meio { max-width: 700px; margin: 18px auto 0; }
+    .tres { margin-top: 26px; }
+    .planos--um { max-width: 560px; margin-inline: auto; }
+    @media (min-width: 900px) { .planos--um { grid-template-columns: 1fr; } .hero__aviso { margin-inline: 0; } }
+    .meio { padding: 40px 0; text-align: center; }
+    .meio .frase { font-family: var(--ft); font-weight: 800; font-size: clamp(1.2rem, 4.6vw, 1.6rem); line-height: 1.25; color: var(--marinho); text-wrap: balance; }
+    .meio .cta { margin-top: 20px; }
+    .duas .foto { object-fit: cover; }
+    .caixa--meio { max-width: 700px; margin-inline: auto; }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+    <symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-moeda" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2.2 0 3 6 1.4 6 4.3 0 1.3-1.3 2.2-3 2.2-1.4 0-2.5-.6-3-1.6"/></symbol>
+    <symbol id="i-loja" viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M10 21v-6h4v6"/></symbol>
+    <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-chave" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.3L3 18l3 3 6.2-6.2a4 4 0 0 0 5.3-5.3L15 12l-3-3z"/></symbol>
+    <symbol id="i-casa" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-5h4v5"/></symbol>
+    <symbol id="i-grafico" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M4 4h11l5 5v11H4zM15 4v5h5M8 13h8M8 17h6"/></symbol>
+    <symbol id="i-globo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+    <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-pessoa" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
+    <symbol id="i-raio" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9v6l5-3z"/></symbol>
+    <symbol id="i-floco" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M20.7 7L3.3 17M9 4l3 2.5L15 4M9 20l3-2.5 3 2.5"/></symbol>
+    <symbol id="i-presente" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12M12 9c-1.5-4-6-4-6-1.5S10 9 12 9zm0 0c1.5-4 6-4 6-1.5S14 9 12 9z"/></symbol>
+  </svg>
+
+  <div class="corre">
+    <div class="corre__trilho" aria-hidden="true">
+      <ul><li>A ESCADA DO FRIO EM 3 DEGRAUS</li><li>GUIA EM PDF DE 106 PÁGINAS</li><li>VALIDADO POR 20 EMPRESAS DO RAMO</li><li>PREÇOS COM DATA E FONTE</li><li>R$ 12,90 EM PAGAMENTO ÚNICO</li><li>DO PRIMEIRO SERVIÇO À EMPRESA</li></ul>
+      <ul><li>A ESCADA DO FRIO EM 3 DEGRAUS</li><li>GUIA EM PDF DE 106 PÁGINAS</li><li>VALIDADO POR 20 EMPRESAS DO RAMO</li><li>PREÇOS COM DATA E FONTE</li><li>R$ 12,90 EM PAGAMENTO ÚNICO</li><li>DO PRIMEIRO SERVIÇO À EMPRESA</li></ul>
+    </div>
+  </div>
+
+  <header class="topo">
+    <div class="larg topo__dentro">
+      <a class="marca" href="#inicio"><svg class="ic"><use href="#i-floco"/></svg><span class="campo">[NOME DA MARCA]</span></a>
+      <a class="topo__botao" href="#oferta" data-checkout>Quero o guia</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- ───────── HERO ───────── -->
+    <section class="hero">
+      <div class="larg hero__grade">
+        <div>
+          <span class="selo">A Escada do Frio</span>
+          <h1>Do zero a <em>mais de R$ 100 mil</em> de faturamento por mês. O guia mostra <em>a escada inteira.</em></h1>
+          <p class="hero__sub">O caminho de empresas reais que começaram pequenas, como renda extra, e hoje atendem regiões inteiras. São <b>3 degraus</b>: instalar bem feito, fazer o cliente voltar e montar equipe. PDF de 106 páginas, <b>R$ 12,90</b>.</p>
+        </div>
+        <div>
+          <div class="palco" aria-hidden="true">
+            <div class="palco__guia"><img src="img/capa-guia-480.webp" width="480" height="681" alt="" fetchpriority="high"></div>
+            <img class="palco__forn" src="img/pagina-precos-por-estado.webp" width="560" height="794" alt="">
+            <img class="palco__pag" src="img/pagina-checklist.webp" width="560" height="794" alt="">
+            <p class="palco__selo"><b>106</b><span>páginas</span></p>
+          </div>
+        </div>
+        <div>
+          <div class="cta"><a class="botao" href="#oferta" data-checkout><span class="brilho"></span>Quero o guia por R$ 12,90<svg class="ic"><use href="#i-seta"/></svg></a></div>
+          <p class="micro">Pagamento único. PDF por e-mail logo depois do pagamento.</p>
+          <ul class="pilulas">
+            <li><svg class="ic"><use href="#i-ok"/></svg><span>3 degraus: do primeiro serviço à empresa</span></li>
+            <li><svg class="ic"><use href="#i-ok"/></svg><span>Instalação em 16 etapas, com foto</span></li>
+            <li><svg class="ic"><use href="#i-ok"/></svg><span>Preço por serviço e por estado</span></li>
+            <li><svg class="ic"><use href="#i-ok"/></svg><span>Plano dos primeiros 90 dias</span></li>
+          </ul>
+          <p class="micro hero__aviso">Faturamento de empresas reais do ramo, ouvidas em dezembro de 2026. Não é promessa de resultado. Faturamento não é lucro.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── CARTA AO LEITOR ───────── -->
+    <section id="carta">
+      <div class="larg duas">
+        <div class="prosa">
+          <div class="cab rv"><span class="selo">Carta ao leitor</span><h2>Instalar um aparelho é serviço. <em>Fazer o cliente voltar é negócio.</em></h2></div>
+          <p class="rv">Conversamos com <b>20 donos de empresa de instalação</b> em Passos, Itaú de Minas e Cássia (MG), em dezembro de 2026. Todos estão no ramo há mais de 10 anos.</p>
+          <p class="rv">O faturamento dessas empresas vai de cerca de <b>R$ 10 mil a mais de R$ 100 mil por mês</b>. A técnica é a mesma. O que muda é a estrutura: agenda, cliente cadastrado, contrato e equipe.</p>
+          <p class="rv">A gente organizou o que eles contaram em 3 degraus e chamou de <b>Escada do Frio</b>. O guia entrega o mapa. Subir é trabalho seu.</p>
+          <p class="aviso rv">Faixa de faturamento levantada com essas 20 empresas. Não é promessa nem garantia de resultado. Faturamento não é lucro.</p>
+        </div>
+        <img class="foto rv" src="img/hero-instalador-800.webp" width="800" height="1000" style="aspect-ratio: 4 / 4.2; object-fit: cover" alt="Instalador de polo azul-marinho na escada, nivelando um split na parede da sala" loading="lazy">
+      </div>
+    </section>
+
+    <!-- ───────── A ESCADA DO FRIO ───────── -->
+    <section class="fundo-escuro" id="escada">
+      <div class="larg">
+        <div class="cab rv">
+          <span class="selo">O caminho</span>
+          <h2>Os <em>3 degraus</em> da Escada do Frio</h2>
+          <p class="sub">Cada degrau tem o seu lugar no guia. Você vê o caminho inteiro e decide até onde quer ir. Toque em cada degrau.</p>
+        </div>
+        <div class="abas rv" role="tablist" aria-label="Os três degraus" data-abas>
+          <button class="aba" role="tab" id="aba-d1" aria-controls="d1" aria-selected="true"><b>1</b>Mão na Massa</button>
+          <button class="aba" role="tab" id="aba-d2" aria-controls="d2" aria-selected="false"><b>2</b>Cliente que Volta</button>
+          <button class="aba" role="tab" id="aba-d3" aria-controls="d3" aria-selected="false"><b>3</b>Empresa</button>
+        </div>
+        <div style="color: var(--tinta)">
+          <article class="painel" role="tabpanel" id="d1" aria-labelledby="aba-d1">
+            <h3 style="color: var(--marinho)">Degrau 1 · Mão na Massa</h3>
+            <span class="painel__faixa">Faixa observada: por volta de R$ 10 mil por mês de faturamento</span>
+            <div class="colunas-2">
+              <p><b>Como é:</b> você, sozinho ou com um ajudante na temporada, fazendo instalação e limpeza.</p>
+              <p><b>De onde vem esse número:</b> instalar um aparelho de 9.000 BTU vai de R$ 350 a R$ 800 só de mão de obra em São Paulo, e de R$ 285 a R$ 645 em Minas. A limpeza completa vai de R$ 180 a R$ 350.</p>
+              <p><b>A conta de exemplo do guia:</b> no mês fraco, 6 instalações e 10 limpezas somam R$ 5.000 de serviço. No mês cheio, 24 instalações e 16 limpezas somam R$ 16.720. É exercício para você refazer com os seus números, não previsão de ganho.</p>
+              <p><b>Por onde começa:</b> no plano de 90 dias do guia, a limpeza entra na semana 3 e as primeiras instalações, ao lado de alguém experiente, entre a semana 5 e a 8. A faixa do degrau não é meta dos 90 dias: vem com prática, agenda e temporada.</p>
+            </div>
+          </article>
+          <article class="painel" role="tabpanel" id="d2" aria-labelledby="aba-d2">
+            <h3 style="color: var(--marinho)">Degrau 2 · Cliente que Volta</h3>
+            <span class="painel__faixa">Faixa observada: entre uma ponta e outra</span>
+            <div class="colunas-2">
+              <p><b>Como é:</b> agenda fixa, cadastro de clientes com data de retorno e contratos mensais com comércio.</p>
+              <p><b>Por que o faturamento sobe:</b> a base acumula. Sessenta clientes com limpeza a cada 6 meses são cerca de 10 agendamentos por mês sem gastar com anúncio. Contrato de manutenção com loja, clínica ou escritório vai de R$ 300 a R$ 1.200 por mês, no exemplo que o guia traz.</p>
+            </div>
+          </article>
+          <article class="painel" role="tabpanel" id="d3" aria-labelledby="aba-d3">
+            <h3 style="color: var(--marinho)">Degrau 3 · Empresa</h3>
+            <span class="painel__faixa">Faixa observada: mais de R$ 100 mil por mês de faturamento</span>
+            <div class="colunas-2">
+              <p><b>Como é:</b> equipes na rua, contratos de manutenção com plano documentado (o PMOC, que prédio de uso coletivo é obrigado a ter), aparelhos maiores de loja e escritório e venda ou indicação de aparelho.</p>
+              <p><b>Por que não é mágica:</b> essas empresas existem, e existem em cidade pequena do interior de Minas. O que elas têm a mais é estrutura: gente, contrato e linha comercial.</p>
+            </div>
+          </article>
+        </div>
+        <p class="aviso aviso--caixa rv">As faixas dos degraus são o faturamento que levantamos com 20 pequenos e médios empresários do ramo em Passos, Itaú de Minas e Cássia (MG), em dezembro de 2026. A conta do degrau 1 é o exemplo que está no guia, um exercício com preços médios. Nada disso é promessa ou garantia de resultado. Faturamento não é lucro. O resultado de cada pessoa depende de formação prática, investimento, dedicação, região e época do ano.</p>
+      </div>
+    </section>
+
+    <!-- CASOS REAIS: seção aprovada na copy, fora do ar até o Adriel ter os três casos com autorização. Não preencher com dado inventado.
+    <section id="casos"><div class="larg"><div class="cab"><span class="selo">Casos reais</span><h2>Quem já subiu a escada começou no <em>primeiro degrau</em></h2><p class="sub">Empresas que começaram pequenas, como renda extra, e hoje atendem regiões inteiras.</p></div>
+      <div class="cards"><article class="card"><b>[CASE REAL 1]</b><p>Nome da empresa e cidade. Como começou. Como está hoje.</p></article><article class="card"><b>[CASE REAL 2]</b><p>...</p></article><article class="card"><b>[CASE REAL 3]</b><p>...</p></article></div>
+      <p class="aviso">Os valores de faturamento são de empresas reais do ramo, levantados em conversa com 20 pequenos e médios empresários de Passos, Itaú de Minas e Cássia (MG), em dezembro de 2026. Não são promessa nem garantia de resultado. Faturamento não é lucro.</p></div></section>
+    -->
+
+    <!-- ───────── CALCULADORA ───────── -->
+    <section id="conta">
+      <div class="larg duas">
+        <div>
+          <div class="cab rv" style="text-align: left">
+            <span class="selo">A conta do guia</span>
+            <h2>Refaça a conta com os <em>seus números</em></h2>
+            <p class="sub" style="margin-left: 0">É a mesma conta do degrau 1. Arraste e veja o faturamento de serviço mudar, do mês fraco ao mês cheio.</p>
+          </div>
+          <div class="calc rv" data-calc>
+            <div class="calc__pre" role="group" aria-label="Exemplos prontos">
+              <button type="button" data-pre="0,8,550,220" aria-pressed="false">Renda extra</button>
+              <button type="button" data-pre="6,10,500,200" aria-pressed="false">Mês fraco</button>
+              <button type="button" data-pre="24,16,550,220" aria-pressed="true">Mês cheio</button>
+            </div>
+            <div class="calc__linha"><label for="c-inst">Instalações no mês <output data-o="inst">24</output></label><input id="c-inst" type="range" min="0" max="30" step="1" value="24" data-i="inst"></div>
+            <div class="calc__linha"><label for="c-pinst">Preço da instalação <output data-o="pinst">R$ 550</output></label><input id="c-pinst" type="range" min="285" max="800" step="5" value="550" data-i="pinst"></div>
+            <div class="calc__linha"><label for="c-limp">Limpezas no mês <output data-o="limp">16</output></label><input id="c-limp" type="range" min="0" max="40" step="1" value="16" data-i="limp"></div>
+            <div class="calc__linha"><label for="c-plimp">Preço da limpeza <output data-o="plimp">R$ 220</output></label><input id="c-plimp" type="range" min="180" max="350" step="5" value="220" data-i="plimp"></div>
+            <p class="calc__total" aria-live="polite"><span>Faturamento de serviço no mês</span><b data-o="total">R$ 16.720</b><small>Antes de combustível, material, ajudante, anúncio e imposto</small></p>
+            <p class="aviso">Conta de exercício, com as faixas de preço do guia (instalação de 9.000 BTU de R$ 285 a R$ 800, limpeza de R$ 180 a R$ 350). Não é previsão de ganho nem promessa de resultado. Faturamento não é lucro.</p>
+          </div>
+        </div>
+        <img class="foto rv" src="img/van-640.webp" srcset="img/van-640.webp 640w, img/van-1200.webp 1200w" sizes="(min-width: 900px) 500px, 100vw" width="640" height="360" alt="Instalador carregando a van com a maleta de ferramentas e o rolo de cobre ao amanhecer" loading="lazy">
+      </div>
+    </section>
+
+    <!-- ───────── DO PRIMEIRO SERVIÇO AO CLIENTE QUE VOLTA ───────── -->
+    <section class="fundo-claro" id="negocio">
+      <div class="larg">
+        <div class="cab rv">
+          <span class="selo">O degrau 2</span>
+          <h2>Como o primeiro serviço vira <em>cliente que volta</em></h2>
+          <p class="sub">Cada aparelho instalado vira três serviços.</p>
+        </div>
+        <ol class="tres rv">
+          <li>A instalação, agora</li>
+          <li>A limpeza, a cada 6 a 12 meses</li>
+          <li>A manutenção ou a troca, um dia</li>
+        </ol>
+        <div class="prosa prosa--meio">
+          <p class="rv">É esse retorno que forma a sua carteira de clientes. A conta está aberta no guia, para você refazer com os seus números.</p>
+          <p class="rv">O plano dos primeiros 90 dias, semana a semana, mostra por onde começar: <b>limpeza primeiro, instalação depois</b>, sempre ao lado de alguém experiente nas primeiras.</p>
+          <p class="rv">Nada de achismo. Cada número do material tem data e fonte.</p>
+        </div>
+        <ul class="cards">
+          <li class="card rv"><b data-conta="50.15" data-dec="2" data-antes="R$ " data-depois=" bilhões">R$ 50,15 bilhões</b><p>Faturamento do setor de climatização no Brasil em 2025. Alta de 10,4% sobre o ano anterior.</p><small>Fonte: Febrava e ABRAVA</small></li>
+          <li class="card rv" style="--d: .08s"><b data-conta="18" data-depois="%">18%</b><p>Crescimento esperado para instalação e manutenção em 2026. A maior expectativa entre os segmentos do setor.</p><small>Fonte: sondagem ABRAVA publicada no Valor Econômico</small></li>
+          <li class="card rv" style="--d: .16s"><b>15% a 22%</b><p>É a parte das casas brasileiras que tem ar-condicionado. A maioria ainda vai comprar o primeiro.</p><small>Fonte: EPE, Midea e IBGE</small></li>
+        </ul>
+        <p class="caixa rv"><b>O outro lado, sem enfeite.</b> A procura é mais forte de outubro a março e cai no inverno, principalmente no Sul e no Sudeste. O guia mostra como atravessar a baixa com limpeza, contrato mensal com comércio e caixa guardado do verão.</p>
+      </div>
+    </section>
+
+    <!-- ───────── CHAMADA DO MEIO ───────── -->
+    <section class="meio">
+      <div class="estreito rv">
+        <p class="frase">A escada inteira, do primeiro serviço à empresa, em 106 páginas. R$ 12,90.</p>
+        <div class="cta"><a class="botao" href="#oferta" data-checkout><span class="brilho"></span>Quero o guia completo<svg class="ic"><use href="#i-seta"/></svg></a></div>
+        <p class="micro">Pagamento único. PDF por e-mail logo depois do pagamento.</p>
+      </div>
+    </section>
+
+    <!-- ───────── PÁGINAS DO GUIA ───────── -->
+    <section class="fundo-claro" id="material">
+      <div class="larg cab rv">
+        <span class="selo">Por dentro do PDF</span>
+        <h2>Páginas <em>de verdade</em> do guia</h2>
+        <p class="sub">Feito para ler no celular. Veja como os preços, o checklist e as fotos aparecem na página.</p>
+      </div>
+      <div class="esteira" data-esteira style="--t: 36s" tabindex="0" role="group" aria-label="Páginas do guia">
+        <ul>
+          <li><figure class="folha"><img src="img/pagina-precos-por-estado.webp" width="560" height="794" alt="Página do guia com a tabela de preços de instalação por estado" decoding="async"><figcaption>Tabela de preços por estado</figcaption></figure></li>
+          <li><figure class="folha"><img src="img/pagina-checklist.webp" width="560" height="794" alt="Página do guia com o checklist de bolso" decoding="async"><figcaption>Checklist de bolso da instalação</figcaption></figure></li>
+          <li><figure class="folha"><img src="img/pagina-fase1.webp" width="560" height="794" alt="Página do guia com as ferramentas da fase 1 e os preços" decoding="async"><figcaption>Ferramentas da fase 1, com preço</figcaption></figure></li>
+          <li><figure class="folha"><img src="img/pagina-90-dias.webp" width="560" height="794" alt="Página do guia com o plano dos primeiros 90 dias" decoding="async"><figcaption>Plano dos primeiros 90 dias</figcaption></figure></li>
+          <li><figure class="folha"><img src="img/pagina-conta.webp" width="560" height="794" alt="Página do guia com a conta de exemplo: mês fraco e mês cheio" decoding="async"><figcaption>A conta do mês fraco e do mês cheio</figcaption></figure></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ───────── O QUE TEM NO GUIA ───────── -->
+    <section id="conteudo">
+      <div class="larg">
+        <div class="cab rv">
+          <span class="selo">Conteúdo</span>
+          <h2>O que você encontra nas <em>106 páginas</em></h2>
+          <p class="sub">A técnica e o negócio na mesma ordem, do primeiro contato com o aparelho até o cliente que volta.</p>
+        </div>
+        <ul class="fichas fichas--azul">
+          <li class="rv"><svg class="ic"><use href="#i-chave"/></svg><span>Como o split funciona, peça por peça<small>E a conta de BTU em 1 minuto</small></span></li>
+          <li class="rv" style="--d: .06s"><svg class="ic"><use href="#i-moeda"/></svg><span>As ferramentas em 3 fases, com preço<small>A fase 1 custa de R$ 600 a R$ 700</small></span></li>
+          <li class="rv" style="--d: .12s"><svg class="ic"><use href="#i-floco"/></svg><span>Limpeza completa de split<small>O serviço por onde o plano de 90 dias começa</small></span></li>
+          <li class="rv"><svg class="ic"><use href="#i-doc"/></svg><span>Instalação de split em 16 etapas<small>Do orçamento à entrega, com foto e checklist</small></span></li>
+          <li class="rv" style="--d: .06s"><svg class="ic"><use href="#i-escudo"/></svg><span>Os 14 erros que queimam compressor e nome</span></li>
+          <li class="rv" style="--d: .12s"><svg class="ic"><use href="#i-raio"/></svg><span>Segurança no serviço<small>Eletricidade, altura, nitrogênio e o fluido R-32</small></span></li>
+          <li class="rv"><svg class="ic"><use href="#i-grafico"/></svg><span>Quanto cobrar por serviço e por estado<small>Com a fórmula do seu próprio preço</small></span></li>
+          <li class="rv" style="--d: .06s"><svg class="ic"><use href="#i-pessoa"/></svg><span>Como achar os primeiros clientes<small>Google de graça, WhatsApp, condomínio e loja</small></span></li>
+          <li class="rv" style="--d: .12s"><svg class="ic"><use href="#i-relogio"/></svg><span>Plano dos primeiros 90 dias<small>Semana a semana, no seu ritmo</small></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ───────── PARA QUEM É ───────── -->
+    <section class="fundo-claro" id="para-quem">
+      <div class="larg">
+        <div class="cab rv">
+          <span class="selo">Para quem é</span>
+          <h2>Para quem quer começar no <em>degrau 1</em></h2>
+          <p class="sub">Você não precisa de experiência. Precisa de vontade de trabalhar e de um passo a passo claro.</p>
+        </div>
+        <ul class="fichas">
+          <li class="rv"><svg class="ic"><use href="#i-pessoa"/></svg><span>Quem nunca trabalhou na área e quer entender o negócio antes de investir</span></li>
+          <li class="rv" style="--d: .06s"><svg class="ic"><use href="#i-relogio"/></svg><span>Quem tem emprego e quer começar como renda extra</span></li>
+          <li class="rv" style="--d: .12s"><svg class="ic"><use href="#i-chave"/></svg><span>Ajudantes e auxiliares que querem assinar o próprio serviço</span></li>
+          <li class="rv"><svg class="ic"><use href="#i-raio"/></svg><span>Eletricistas, pedreiros e montadores que querem somar mais um serviço</span></li>
+          <li class="rv" style="--d: .06s"><svg class="ic"><use href="#i-loja"/></svg><span>Quem já instala e quer subir para o degrau 2 e o 3</span></li>
+          <li class="rv" style="--d: .12s"><svg class="ic"><use href="#i-casa"/></svg><span>Quem só quer cuidar do próprio aparelho e não pagar a mais</span></li>
+        </ul>
+        <div><p class="caixa caixa--meio rv"><b>Antes de comprar, saiba disto.</b> O guia não substitui treino prático. Instalar envolve eletricidade, altura, gás sob pressão e fluido levemente inflamável. As primeiras instalações devem ser ao lado de alguém experiente.</p></div>
+      </div>
+    </section>
+
+    <!-- ───────── DE ONDE VEM ───────── -->
+    <section id="validado">
+      <div class="larg">
+        <div class="cab rv">
+          <span class="selo">De onde vem o conteúdo</span>
+          <h2>Conteúdo validado por <em>20 empresas</em> que atuam no ramo há mais de 10 anos</h2>
+          <p class="sub">Validar foi conversar com as empresas. A técnica e os preços vêm de fonte com data.</p>
+        </div>
+        <ul class="origem">
+          <li class="rv"><svg class="ic"><use href="#i-pessoa"/></svg><span><b>20 empresas do ramo.</b> Conversa com 20 pequenos e médios empresários de instalação em Passos, Itaú de Minas e Cássia (MG), em dezembro de 2026.</span></li>
+          <li class="rv" style="--d: .06s"><svg class="ic"><use href="#i-doc"/></svg><span><b>Manuais de fabricante.</b> Manuais de instalação da Midea, LG, Gree e Elgin e o manual de boas práticas do Ministério do Meio Ambiente.</span></li>
+          <li class="rv"><svg class="ic"><use href="#i-moeda"/></svg><span><b>Preços pesquisados.</b> Pesquisas de mercado e lojas online brasileiras, com data de dezembro de 2026.</span></li>
+          <li class="rv" style="--d: .06s"><svg class="ic"><use href="#i-grafico"/></svg><span><b>Dados do setor.</b> ABRAVA, Febrava, CIEAM, IBGE, EPE e CAGED, com link no fim do guia.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ───────── OFERTA ───────── -->
+    <section class="fundo-claro" id="oferta">
+      <div class="larg">
+        <div class="cab rv">
+          <span class="selo">O guia inteiro</span>
+          <h2>A Escada do Frio inteira, <em>em PDF</em></h2>
+          <p class="sub">Ar-Condicionado: da Primeira Instalação ao Seu Próprio Negócio. Edição 2027.</p>
+        </div>
+        <div class="planos planos--um">
+          <article class="plano plano--cheio rv">
+            <span class="fita">Edição 2027</span>
+            <h3>E-book em PDF</h3>
+            <p class="plano__sub">106 páginas, 15 capítulos, 50 fotos e esquemas</p>
+            <p class="plano__rot">Você recebe:</p>
+            <ul class="lista">
+              <li><svg class="ic"><use href="#i-ok"/></svg><span>Os 3 degraus da Escada do Frio: Mão na Massa, Cliente que Volta e Empresa</span></li>
+              <li><svg class="ic"><use href="#i-ok"/></svg><span>Instalação em 16 etapas com foto e checklist de bolso</span></li>
+              <li><svg class="ic"><use href="#i-ok"/></svg><span>Ferramentas em 3 fases, com preço: a fase 1 custa de R$ 600 a R$ 700</span></li>
+              <li><svg class="ic"><use href="#i-ok"/></svg><span>Quanto cobrar por serviço e por estado, com a fórmula do seu próprio preço</span></li>
+              <li><svg class="ic"><use href="#i-ok"/></svg><span>Como achar os primeiros clientes: Google de graça, WhatsApp, condomínio e loja</span></li>
+              <li><svg class="ic"><use href="#i-ok"/></svg><span>Plano dos primeiros 90 dias, semana a semana</span></li>
+              <li><svg class="ic"><use href="#i-ok"/></svg><span>Os 14 erros que queimam compressor e nome</span></li>
+              <li><svg class="ic"><use href="#i-ok"/></svg><span>Como atravessar a baixa do inverno: limpeza, contrato mensal e caixa guardado</span></li>
+            </ul>
+            <p class="plano__rot">Já vem dentro do guia:</p>
+            <ul class="capinhas" aria-label="Materiais que vêm dentro do guia">
+              <li data-n="1">Checklist de bolso</li><li data-n="2">Preços por estado</li><li data-n="3">Kit em 3 fases</li><li data-n="4">Plano de 90 dias</li><li data-n="5">Os 14 erros</li>
+              <li data-n="6">Conta de BTU</li><li data-n="7">Respostas de WhatsApp</li><li data-n="8">Textos de anúncio</li><li data-n="9">Termo de garantia</li><li data-n="10">Tabela de preços em branco</li>
+            </ul>
+            <p class="plano__de">Pagamento único</p>
+            <p class="plano__por">R$ 12,90</p>
+            <a class="botao" href="#oferta" data-checkout><span class="brilho"></span>Comprar o guia por R$ 12,90<svg class="ic"><use href="#i-seta"/></svg></a>
+            <p class="micro">PDF por e-mail logo depois do pagamento. Lê no celular ou no computador.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── GARANTIA ───────── -->
+    <section id="garantia">
+      <div class="estreito garantia rv">
+        <div class="selo-garantia" aria-hidden="true"><svg class="ic"><use href="#i-escudo"/></svg><span>Garantia</span><span>da compra</span></div>
+        <div>
+          <span class="selo">Garantia</span>
+          <h2 style="margin-top: 12px">Garantia da sua compra</h2>
+          <div class="garantia__corpo">
+            <p><span class="campo">[GARANTIA]</span></p>
+            <p>Problema na compra ou na entrega do PDF: fale com <span class="campo">[CANAL DE SUPORTE]</span>.</p>
+            <p><b>A garantia é da sua compra.</b> Não é garantia de faturamento, e nenhum material sério promete isso.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── DÚVIDAS ───────── -->
+    <section class="fundo-claro" id="duvidas">
+      <div class="estreito">
+        <div class="cab rv">
+          <span class="selo">Dúvidas</span>
+          <h2>Perguntas frequentes</h2>
+        </div>
+        <div class="sanfona rv" data-abre-primeiro>
+          <details><summary>Preciso ter experiência para usar o guia?</summary><p>Não. O guia começa do zero, com linguagem simples e uma etapa de cada vez.</p></details>
+          <details><summary>Como eu recebo?</summary><p>O PDF chega por e-mail logo depois do pagamento. Você lê no celular ou no computador.</p></details>
+          <details><summary>É um curso em vídeo?</summary><p>Não. É um guia em PDF de 106 páginas, com 15 capítulos e 50 fotos e esquemas.</p></details>
+          <details><summary>Só com o guia eu já consigo instalar?</summary><p>O guia mostra o passo a passo inteiro, em 16 etapas com foto. A mão você pega praticando, e as primeiras instalações devem ser ao lado de alguém experiente. A gente prefere falar isso antes da compra.</p></details>
+          <details><summary>Quanto eu preciso investir para começar?</summary><p>De R$ 600 a R$ 700 para a fase 1 das ferramentas, que é a limpeza. O guia traz as 3 fases com preço, para você montar o kit em etapas.</p></details>
+          <details><summary>Tenho emprego. Dá para tocar junto?</summary><p>Dá. O caminho começa pela limpeza, que cabe nas horas livres e pede o kit mais barato. O plano de 90 dias é semana a semana e você segue no seu ritmo.</p></details>
+          <details><summary>Vou faturar R$ 10 mil por mês?</summary><p>Ninguém pode te prometer isso. O que a gente pode dizer é o que encontrou: 20 empresas do ramo em Passos, Itaú de Minas e Cássia faturando de cerca de R$ 10 mil a mais de R$ 100 mil por mês, em dezembro de 2026. Faturamento não é lucro. O resultado é seu e depende de prática, dedicação, cidade e época do ano.</p></details>
+          <details><summary>E se eu tiver problema com a compra?</summary><p><span class="campo">[GARANTIA]</span> Para qualquer problema na compra ou na entrega do PDF, fale com <span class="campo">[CANAL DE SUPORTE]</span>.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── CTA FINAL ───────── -->
+    <section class="fundo-escuro final">
+      <div class="estreito rv">
+        <h2>Instalar é o degrau 1. <em style="font-style: normal; color: var(--quente-claro)">O guia mostra os outros dois.</em></h2>
+        <p class="sub">O caminho vai na sua mão. Até onde subir é decisão e trabalho seu.</p>
+        <div class="cta"><a class="botao" href="#oferta" data-checkout><span class="brilho"></span>Quero começar pelo degrau 1<svg class="ic"><use href="#i-seta"/></svg></a></div>
+        <ul class="final__pontos">
+          <li><svg class="ic"><use href="#i-ok"/></svg>PDF de 106 páginas</li>
+          <li><svg class="ic"><use href="#i-ok"/></svg>Preços com data e fonte</li>
+          <li><svg class="ic"><use href="#i-ok"/></svg>R$ 12,90 em pagamento único</li>
+        </ul>
+        <p class="aviso">A faixa de R$ 10 mil a mais de R$ 100 mil por mês é o faturamento levantado com 20 empresários do ramo em Passos, Itaú de Minas e Cássia (MG), em dezembro de 2026. Não é promessa nem garantia de resultado. Faturamento não é lucro.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="larg">
+      <p>Os valores de R$ 10 mil a mais de R$ 100 mil por mês são a faixa de faturamento que levantamos com 20 pequenos e médios empresários do ramo em Passos, Itaú de Minas e Cássia (MG), em dezembro de 2026. Não são promessa nem garantia de resultado. Faturamento não é lucro: é o que entra no negócio antes de material, combustível, ajudante, anúncio e imposto. O resultado de cada pessoa depende de formação prática, investimento, dedicação, região e época do ano.</p>
+      <p>Este material não substitui treino prático. Instalação de ar-condicionado envolve eletricidade, trabalho em altura, gás sob pressão e fluido inflamável. Os valores técnicos são exemplos de manuais de fabricantes. Na obra, vale sempre o manual do aparelho.</p>
+      <p>As marcas citadas pertencem aos seus donos e aparecem só como informação. Não há parceria nem patrocínio.</p>
+      <p class="rodape__linha"><span class="campo">[NOME DA MARCA]</span> · <span class="campo">[CNPJ, SE HOUVER]</span> · <span class="campo">[CANAL DE SUPORTE]</span></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+      // [LINK DE PAGAMENTO]: cola o endereço do checkout aqui. Vazio = os botões só descem até a oferta.
+      var CHECKOUT = "";
+
+      var $ = function (s, r) { return (r || document).querySelector(s); };
+      var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+      var calmo = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var real = function (n) { return "R$ " + Math.round(n).toLocaleString("pt-BR"); };
+
+      $$("[data-checkout]").forEach(function (a) { if (CHECKOUT) a.href = CHECKOUT; });
+
+      // ── Esteiras: duplica os itens e põe para andar; para no toque ──
+      if (!calmo) {
+        $$("[data-esteira]").forEach(function (est) {
+          var ul = $("ul", est);
+          $$(":scope > li", ul).forEach(function (li) { var c = li.cloneNode(true); c.setAttribute("aria-hidden", "true"); ul.appendChild(c); });
+          est.classList.add("anda");
+          est.removeAttribute("tabindex");
+          var solta;
+          est.addEventListener("touchstart", function () { clearTimeout(solta); est.classList.add("parada"); }, { passive: true });
+          est.addEventListener("touchend", function () { solta = setTimeout(function () { est.classList.remove("parada"); }, 1800); }, { passive: true });
+        });
+      }
+
+      // ── Abas da escada: sem JS os painéis ficam todos abertos ──
+      $$("[data-abas]").forEach(function (lista) {
+        var abas = $$("[role=tab]", lista);
+        function escolher(i, foco) {
+          abas.forEach(function (a, j) {
+            var sel = i === j;
+            a.setAttribute("aria-selected", sel);
+            a.tabIndex = sel ? 0 : -1;
+            document.getElementById(a.getAttribute("aria-controls")).hidden = !sel;
+          });
+          if (foco) abas[i].focus();
+        }
+        abas.forEach(function (a, i) {
+          a.addEventListener("click", function () { escolher(i); });
+          a.addEventListener("keydown", function (e) {
+            if (e.key === "ArrowRight" || e.key === "ArrowDown") { e.preventDefault(); escolher((i + 1) % abas.length, true); }
+            if (e.key === "ArrowLeft" || e.key === "ArrowUp") { e.preventDefault(); escolher((i + abas.length - 1) % abas.length, true); }
+          });
+        });
+        escolher(0);
+      });
+
+      // ── Entrada ao rolar + números que contam ──
+      function contar(el) {
+        var fim = parseFloat(el.getAttribute("data-conta")), dec = +(el.getAttribute("data-dec") || 0);
+        var antes = el.getAttribute("data-antes") || "", depois = el.getAttribute("data-depois") || "", t0 = null;
+        function passo(t) {
+          if (!t0) t0 = t;
+          var p = Math.min(1, (t - t0) / 1100), v = fim * (1 - Math.pow(1 - p, 3));
+          el.textContent = antes + v.toLocaleString("pt-BR", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + depois;
+          if (p < 1) requestAnimationFrame(passo);
+        }
+        requestAnimationFrame(passo);
+      }
+      if ("IntersectionObserver" in window && !calmo) {
+        var olho = new IntersectionObserver(function (es) {
+          es.forEach(function (e) {
+            if (!e.isIntersecting) return;
+            olho.unobserve(e.target);
+            if (e.target.hasAttribute("data-conta")) contar(e.target); else e.target.classList.add("visto");
+          });
+        }, { rootMargin: "0px 0px -8% 0px" });
+        $$(".rv, [data-conta]").forEach(function (el) { olho.observe(el); });
+      } else {
+        $$(".rv").forEach(function (el) { el.classList.add("visto"); });
+      }
+
+      // ── Calculadora ──
+      var calc = $("[data-calc]");
+      if (calc) {
+        var campo = function (n) { return $('[data-i="' + n + '"]', calc); }, saida = function (n) { return $('[data-o="' + n + '"]', calc); };
+        var atualizar = function () {
+          var i = +campo("inst").value, pi = +campo("pinst").value, l = +campo("limp").value, pl = +campo("plimp").value;
+          saida("inst").textContent = i; saida("limp").textContent = l;
+          saida("pinst").textContent = real(pi); saida("plimp").textContent = real(pl);
+          saida("total").textContent = real(i * pi + l * pl);
+        };
+        $$("input", calc).forEach(function (el) {
+          el.addEventListener("input", function () { $$("[data-pre]", calc).forEach(function (b) { b.setAttribute("aria-pressed", "false"); }); atualizar(); });
+        });
+        $$("[data-pre]", calc).forEach(function (b) {
+          b.addEventListener("click", function () {
+            var v = b.getAttribute("data-pre").split(",");
+            campo("inst").value = v[0]; campo("limp").value = v[1]; campo("pinst").value = v[2]; campo("plimp").value = v[3];
+            $$("[data-pre]", calc).forEach(function (o) { o.setAttribute("aria-pressed", o === b); });
+            atualizar();
+          });
+        });
+        atualizar();
+      }
+
+      // ── A primeira pergunta já vem aberta ──
+      var prim = $("[data-abre-primeiro] details"); if (prim) prim.open = true;
+    })();
+  </script>
+</body>
+</html>
