@@ -10,6 +10,20 @@
   <link rel="preload" as="font" type="font/woff2" href="fontes/poppins-800.woff2" crossorigin>
   <link rel="preload" as="image" href="img/capa-guia-480.webp" type="image/webp">
   <script>document.documentElement.className = "js";</script>
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1525222613064830');
+  fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
   <!--
     v4 (31/12/2026). Copy aprovada (revisão 3) aplicada no visual e na estrutura da v3.
     Produto: só o e-book, R$ 12,90, sem VSL. A v3 (mini curso + dois planos) está em _versoes.
@@ -345,6 +359,7 @@
   </style>
 </head>
 <body>
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1525222613064830&amp;ev=PageView&amp;noscript=1"></noscript>
   <svg width="0" height="0" style="position: absolute" aria-hidden="true">
     <symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
@@ -730,7 +745,22 @@
       var calmo = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       var real = function (n) { return "R$ " + Math.round(n).toLocaleString("pt-BR"); };
 
-      $$("[data-checkout]").forEach(function (a) { if (CHECKOUT) a.href = CHECKOUT; });
+      // Leva os parâmetros do anúncio (UTMs etc.) para o checkout e avisa o Pixel no clique.
+      var PASSAR = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid", "src", "sck"];
+      function comOrigem(url) {
+        try {
+          var u = new URL(url), q = new URLSearchParams(location.search);
+          PASSAR.forEach(function (k) { if (q.get(k) && !u.searchParams.has(k)) u.searchParams.set(k, q.get(k)); });
+          return u.toString();
+        } catch (e) { return url; }
+      }
+      $$("[data-checkout]").forEach(function (a) {
+        if (!CHECKOUT) return;
+        a.href = comOrigem(CHECKOUT);
+        a.addEventListener("click", function () {
+          if (typeof window.fbq === "function") window.fbq("track", "InitiateCheckout", { content_name: "guia-ar-condicionado" });
+        });
+      });
 
       // ── Esteiras: duplica os itens e põe para andar; para no toque ──
       if (!calmo) {
